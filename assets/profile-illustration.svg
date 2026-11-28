@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 460" fill="none">
+  <defs>
+    <linearGradient id="panel" x1="30" y1="24" x2="328" y2="438" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#173552"/>
+      <stop offset="1" stop-color="#091725"/>
+    </linearGradient>
+    <linearGradient id="face" x1="136" y1="132" x2="238" y2="299" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B9D7F2"/>
+      <stop offset="1" stop-color="#6F9FC8"/>
+    </linearGradient>
+    <linearGradient id="jacket" x1="96" y1="295" x2="277" y2="423" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2B5B83"/>
+      <stop offset="1" stop-color="#142C45"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="115" y1="94" x2="243" y2="222" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#192B3D"/>
+      <stop offset="1" stop-color="#0C1928"/>
+    </linearGradient>
+    <radialGradient id="light" cx="0" cy="0" r="1" gradientTransform="matrix(0 212 -164 0 176 163)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4F9AE0" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#4F9AE0" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="crop">
+      <rect x="14" y="14" width="332" height="432" rx="18"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#crop)">
+    <rect x="14" y="14" width="332" height="432" rx="18" fill="url(#panel)"/>
+    <rect x="14" y="14" width="332" height="432" fill="url(#light)"/>
+    <path d="M25 343h310M25 361h310M25 379h310M25 397h310" stroke="#8DBCE7" stroke-opacity=".09"/>
+    <path d="M42 35h54M42 43h26M270 407h48" stroke="#8DBCE7" stroke-opacity=".4" stroke-linecap="round"/>
+    <circle cx="181" cy="213" r="144" stroke="#79B8EE" stroke-opacity=".17"/>
+    <circle cx="181" cy="213" r="121" stroke="#79B8EE" stroke-opacity=".12" stroke-dasharray="3 9"/>
+    <path d="M41 152h48l13 13h24M250 115h27l16 16h26M269 287h25l12-12h22" stroke="#78B9F0" stroke-opacity=".36"/>
+    <circle cx="41" cy="152" r="3" fill="#85C4FB"/>
+    <circle cx="319" cy="131" r="3" fill="#85C4FB"/>
+    <circle cx="328" cy="275" r="3" fill="#85C4FB"/>
+
+    <path d="M73 455c4-56 34-103 91-116l18-4 18 4c57 13 87 60 91 116H73Z" fill="url(#jacket)"/>
+    <path d="m138 316 44 31 43-31 16 11-27 53h-65l-27-53 16-11Z" fill="#A6CAE9"/>
+    <path d="m150 331 32 26 31-26-12 73h-39l-12-73Z" fill="#17344F"/>
+    <path d="M111 375c21-27 43-39 71-39 29 0 54 13 75 40l-25 79H98l13-80Z" fill="url(#jacket)"/>
+    <path d="m131 365 51 35 50-35M181 400v48" stroke="#8DBCE7" stroke-opacity=".55" stroke-width="2"/>
+    <path d="M168 294v42c0 12 27 12 27 0v-42h-27Z" fill="url(#face)"/>
+
+    <path d="M117 187c-5-42 2-82 29-103 20-16 51-18 74-8 39 17 49 61 39 110l-9 37-118 8-15-44Z" fill="url(#hair)"/>
+    <path d="M133 170c0-45 19-72 50-72 35 0 55 27 55 72v47c0 46-22 75-55 75-31 0-50-31-50-75v-47Z" fill="url(#face)"/>
+    <path d="M128 171c6-40 27-66 59-66 22 0 41 11 54 31-19-7-31-20-35-32-16 22-41 35-77 37l-1 30Z" fill="url(#hair)"/>
+    <path d="M132 183c-12-10-21-3-18 12 2 11 9 19 18 20M238 183c12-10 21-3 18 12-2 11-9 19-18 20" fill="#83ACD0"/>
+    <path d="M151 191c7-5 15-5 22-1M191 190c7-4 15-4 22 1" stroke="#294663" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="163" cy="198" r="3" fill="#142B40"/>
+    <circle cx="203" cy="198" r="3" fill="#142B40"/>
+    <path d="M183 200v23l-9 4M168 241c9 7 21 7 30 0" stroke="#426988" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M134 214c7 3 12 2 17-2M218 212c6 4 11 5 17 2" stroke="#78B8E9" stroke-opacity=".75" stroke-width="2" stroke-linecap="round"/>
+
+    <path d="M98 294h24v24H98z" fill="#10243A" stroke="#75B5EB" stroke-opacity=".5"/>
+    <path d="M105 306h10M110 301v10" stroke="#8CC7F7" stroke-linecap="round"/>
+    <path d="M242 302h21v21h-21z" fill="#10243A" stroke="#75B5EB" stroke-opacity=".5"/>
+    <path d="M248 312h9M252.5 308v9" stroke="#8CC7F7" stroke-linecap="round"/>
+    <path d="M41 70h28M41 78h17M284 59h31M284 67h18" stroke="#8DBCE7" stroke-opacity=".3" stroke-linecap="round"/>
+    <circle cx="304" cy="85" r="2" fill="#73B7F0"/>
+    <circle cx="57" cy="267" r="2" fill="#73B7F0"/>
+  </g>
+  <rect x="14.5" y="14.5" width="331" height="431" rx="17.5" stroke="#8DC7F7" stroke-opacity=".48"/>
+</svg>
